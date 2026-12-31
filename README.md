@@ -4,12 +4,12 @@
 
 ## 下载
 
-安装包在 [Releases](https://github.com/yushaw/zhuoling-releases/releases)。现在都是预发布版。每个版本一个发布，桌灵和桌灵小岛各系统的安装包都在里面，选版本号最大的。
+下面的链接始终是最新的正式版。每个版本的说明和 SHA-256 在 [Releases](https://github.com/yushaw/zhuoling-releases/releases)。
 
 | 程序 | macOS 13 以上，Apple 芯片 | Windows 10 1809 以上 / 11，64 位 |
 |---|---|---|
-| 桌灵 | `zhuoling-版本号-arm64.dmg` | `zhuoling-版本号-setup.exe` |
-| 桌灵小岛（带桌灵） | `zhuoling-island-版本号-arm64.dmg` | 制作中 |
+| 桌灵 | [zhuoling-arm64.dmg](https://github.com/yushaw/zhuoling-releases/releases/latest/download/zhuoling-arm64.dmg) | [zhuoling-setup.exe](https://github.com/yushaw/zhuoling-releases/releases/latest/download/zhuoling-setup.exe) |
+| 桌灵小岛（带桌灵） | [zhuoling-island-arm64.dmg](https://github.com/yushaw/zhuoling-releases/releases/latest/download/zhuoling-island-arm64.dmg) | 制作中 |
 
 - Mac 上的桌灵：打开 dmg，把桌灵拖进「应用程序」。
 - Mac 上的桌灵小岛：打开 dmg，双击「安装桌灵小岛」。它会同时装好桌灵；电脑上已有更新的桌灵时不动它。
@@ -19,10 +19,10 @@
 
 ## Windows 会提示「未知发布者」
 
-Windows 安装包目前没有签名证书，打开时系统可能拦一下。用 Edge 下载时，下载列表会写「很少有人下载 zhuoling-…-setup.exe。打开前，请确保你信任……」，要自己选「保留」才能拿到文件。打开前请先核对 Release 页面写的 SHA-256：
+Windows 安装包目前没有签名证书，打开时系统可能拦一下。用 Edge 下载时，下载列表会写「很少有人下载 zhuoling-setup.exe。打开前，请确保你信任……」，要自己选「保留」才能拿到文件。打开前请先核对 Release 页面写的 SHA-256：
 
 ```powershell
-Get-FileHash .\zhuoling-*-setup.exe -Algorithm SHA256
+Get-FileHash .\zhuoling-setup.exe -Algorithm SHA256
 ```
 
 一致再继续安装。
