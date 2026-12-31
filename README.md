@@ -4,12 +4,15 @@
 
 ## 下载
 
-安装包在 [Releases](https://github.com/yushaw/zhuoling-releases/releases)。第一批安装包还没有上传。
+安装包在 [Releases](https://github.com/yushaw/zhuoling-releases/releases)。现在都是预发布版。文件名里的数字是构建号，选最大的那个。
 
-| 程序 | macOS（Apple 芯片） | Windows 10 / 11（64 位） |
+| 程序 | macOS 13 以上，Apple 芯片 | Windows 10 1809 以上 / 11，64 位 |
 |---|---|---|
-| 桌灵 | 准备中 | 准备中 |
-| 桌灵小岛（带桌灵） | 准备中 | 制作中 |
+| 桌灵 | `Zhuoling-构建号-mac-arm64.dmg` | `Zhuoling-构建号-windows-x64.exe` |
+| 桌灵小岛（带桌灵） | `Zhuoling-Island-构建号-mac-arm64.dmg` | 制作中 |
+
+- Mac 上的桌灵：打开 dmg，把桌灵拖进「应用程序」。
+- Mac 上的桌灵小岛：打开 dmg，双击「安装桌灵小岛」。它会同时装好桌灵；电脑上已有更新的桌灵时不动它。
 
 - 只装了桌灵的，以后可以再装桌灵小岛，桌灵的设置和聊天记录不变。
 - 聊天功能要在桌灵的设置里填自己的模型服务密钥。安装包里不带密钥。
@@ -19,14 +22,14 @@
 Windows 安装包目前没有签名证书，下载或打开时系统可能拦一下。请先核对 Release 页面写的 SHA-256：
 
 ```powershell
-Get-FileHash .\Zhuoling-Setup.exe -Algorithm SHA256
+Get-FileHash .\Zhuoling-*-windows-x64.exe -Algorithm SHA256
 ```
 
 一致再继续安装。
 
 ## 升级
 
-- 程序会定期从这个仓库查有没有新版，可以在菜单里关掉。
+- 程序每天从这个仓库查一次有没有新版，下载好以后在退出时装上。桌灵可以在菜单的「更新」里关掉。
 - 请求里不带用户信息。GitHub 会像处理其他下载一样看到 IP 地址。
 - 升级包有单独的签名，签名不对的不会安装。
 - 标签 `feed` 里是给程序读的升级清单，不用手动下载。文件名以 `.zlpack` 结尾的是升级包，也不用手动下载。
