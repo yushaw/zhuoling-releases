@@ -4,7 +4,7 @@
 
 ## 下载
 
-安装包在 [Releases](https://github.com/yushaw/zhuoling-releases/releases)。现在都是预发布版。桌灵的标签是 `zhuoling-v版本号`，桌灵小岛的是 `island-v版本号`，选版本号最大的。
+安装包在 [Releases](https://github.com/yushaw/zhuoling-releases/releases)。现在都是预发布版。每个版本一个发布，桌灵和桌灵小岛各系统的安装包都在里面，选版本号最大的。
 
 | 程序 | macOS 13 以上，Apple 芯片 | Windows 10 1809 以上 / 11，64 位 |
 |---|---|---|
