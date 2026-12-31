@@ -4,12 +4,12 @@
 
 ## 下载
 
-安装包在 [Releases](https://github.com/yushaw/zhuoling-releases/releases)。现在都是预发布版。文件名里的数字是构建号，选最大的那个。
+安装包在 [Releases](https://github.com/yushaw/zhuoling-releases/releases)。现在都是预发布版。桌灵的标签是 `zhuoling-v版本号`，桌灵小岛的是 `island-v版本号`，选版本号最大的。
 
 | 程序 | macOS 13 以上，Apple 芯片 | Windows 10 1809 以上 / 11，64 位 |
 |---|---|---|
-| 桌灵 | `Zhuoling-构建号-mac-arm64.dmg` | `Zhuoling-构建号-windows-x64.exe` |
-| 桌灵小岛（带桌灵） | `Zhuoling-Island-构建号-mac-arm64.dmg` | 制作中 |
+| 桌灵 | `zhuoling-版本号-arm64.dmg` | `zhuoling-版本号-setup.exe` |
+| 桌灵小岛（带桌灵） | `zhuoling-island-版本号-arm64.dmg` | 制作中 |
 
 - Mac 上的桌灵：打开 dmg，把桌灵拖进「应用程序」。
 - Mac 上的桌灵小岛：打开 dmg，双击「安装桌灵小岛」。它会同时装好桌灵；电脑上已有更新的桌灵时不动它。
@@ -22,7 +22,7 @@
 Windows 安装包目前没有签名证书，下载或打开时系统可能拦一下。请先核对 Release 页面写的 SHA-256：
 
 ```powershell
-Get-FileHash .\Zhuoling-*-windows-x64.exe -Algorithm SHA256
+Get-FileHash .\zhuoling-*-setup.exe -Algorithm SHA256
 ```
 
 一致再继续安装。
