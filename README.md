@@ -19,7 +19,7 @@
 
 ## Windows 会提示「未知发布者」
 
-Windows 安装包目前没有签名证书，下载或打开时系统可能拦一下。请先核对 Release 页面写的 SHA-256：
+Windows 安装包目前没有签名证书，打开时系统可能拦一下。用 Edge 下载时，下载列表会写「很少有人下载 zhuoling-…-setup.exe。打开前，请确保你信任……」，要自己选「保留」才能拿到文件。打开前请先核对 Release 页面写的 SHA-256：
 
 ```powershell
 Get-FileHash .\zhuoling-*-setup.exe -Algorithm SHA256
