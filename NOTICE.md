@@ -20,3 +20,4 @@
 ## 字体
 
 - **霞鹜文楷 Lite（LXGW WenKai Lite）**，[来源](https://github.com/lxgw/LxgwWenKai-Lite)，SIL Open Font License 1.1。许可全文随桌灵小岛的安装包提供。
+- **思源黑体（Noto Sans SC）** 常规和半粗，[来源](https://github.com/notofonts/noto-cjk)，SIL Open Font License 1.1。Windows 版桌灵小岛用，只留了用得到的字，许可全文随安装包提供。
